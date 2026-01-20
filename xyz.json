@@ -1,0 +1,247 @@
+[
+    {
+        "pmid": 40430029,
+        "purpose": "to provide an overview of the kiss1/kiss1r system and its involvement in diseases such as reproductive disorders, cancer, diabetes, and cardiovascular disease, and to highlight technologies used to identify kiss1r ligands.",
+        "conclusion": "musk ambrette is identified as one of the few small-molecule compounds acting as a kiss1r ligand, contributing to the understanding of the kiss1/kiss1r system's role in various diseases."
+    },
+    {
+        "pmid": 39501833,
+        "purpose": "to identify specific product types and ingredients causing allergic contact dermatitis in males",
+        "conclusion": "the review identified over 90 allergens causing allergic contact dermatitis in men, with the most common being para-phenylenediamine, minoxidil, musk ambrette, methylisothiazolinone, and cocamidopropyl betaine."
+    },
+    {
+        "pmid": 36172199,
+        "beniftts": [
+            "lowered 24 h-up",
+            "lowered scr",
+            "lowered bun"
+        ],
+        "safty sideeffects": [
+            "increased adverse reaction rate"
+        ],
+        "purpose": "to evaluate the efficacy and safety of abelmoschus moschatus combined with tripterygium glycoside in the treatment of diabetic nephropathy.",
+        "conclusion": "current evidence suggests that abelmoschus moschatus combined with tripterygium glycoside may be more effective in the treatment of diabetic nephropathy, but the safety cannot be ignored due to nearly increasing 2-fold adverse events."
+    },
+    {
+        "pmid": 33237925,
+        "purpose": "to present whole chloroplast genome sequences and annotation of three important species: a. moschatus, a. manihot and a. sagittifolius, and compare with a. esculentus published previously.",
+        "conclusion": "abelmoschus species showed relatively independent inverted-repeats (ir) boundary traits with different boundary genes compared with the other related malvaceae species. the intergenic spacer regions had more polymorphic than protein-coding regions and intronic regions, and thirty mutational hotpots (\u2265200 bp) were identified in abelmoschus."
+    },
+    {
+        "pmid": 30417583,
+        "purpose": "to review natural products with antidiabetic activity focusing on enzyme inhibition mechanisms.",
+        "conclusion": "abelmoschus moschatus and other medicinal plant products show promising effects as enzyme inhibitors for antidiabetic therapy."
+    },
+    {
+        "pmid": 24491767,
+        "purpose": "to develop a sensitive and environment-friendly method based on stir-bar sorptive extraction followed by thermal desorption-gas chromatography-mass spectrometry to determine 8 synthetic musks in vegetables and amended soil samples.",
+        "conclusion": "the method was validated in terms of apparent recoveries, method detection limits, and precision at two different concentration levels, and was applied to the determination of musks in vegetable and amended soil samples."
+    },
+    {
+        "pmid": 19849726,
+        "beniftts": [
+            "reduction in wrinkles"
+        ],
+        "purpose": "to develop a cosmetic active ingredient containing hibiscus abelmoschus seed extract that maintains fgf-2 content in the skin by mimicking the protective effect of heparan sulphate proteoglycans.",
+        "conclusion": "hibiscus abelmoschus seed extract maintains the bioavailability of fgf-2 in the skin by mimicking heparan sulphate proteoglycans, protecting fgf-2 from degradation and stimulating the synthesis of sulphated gags."
+    },
+    {
+        "pmid": 16203117,
+        "beniftts": [
+            "glucose-lowering"
+        ],
+        "purpose": "to investigate the mechanism whereby myricetin exerts its glucose-lowering effects in streptozotocin-induced diabetic rats.",
+        "conclusion": "the plasma glucose-lowering action of myricetin in insulin-deficient animals is mediated by activation of opioid mu-receptors of peripheral tissues in response to increased beta-endorphin secretion."
+    },
+    {
+        "pmid": 11992733,
+        "purpose": "to review the safety and systemic exposure of musk ambrette, musk ketone, and musk xylene when applied dermally.",
+        "conclusion": "musk ambrette, musk ketone, and musk xylene showed low dermal absorption with most excreted in urine as glucuronide conjugates, and no radioactivity detected in plasma or skin after 120 hours."
+    },
+    {
+        "pmid": 8644127,
+        "purpose": "to examine the dna-damaging and mutation-inducing properties of five nitro musk compounds using the sos chromotest and the salmonella/mammalian microsome test.",
+        "conclusion": "musk ambrette showed mutagenicity in salmonella typhimurium ta 100 requiring metabolic activation by rat liver postmitochondrial supernatant (s9) but lacked mutagenicity in the absence of s9 and genotoxicity in the sos chromotest."
+    },
+    {
+        "pmid": 9097117
+    },
+    {
+        "pmid": 7819755,
+        "purpose": "to determine musk ambrette in fragrance products using capillary gas chromatography with electron capture detection.",
+        "conclusion": "the method for determining musk ambrette in fragrance products using gas chromatography with electron capture detection showed average recoveries ranging from 97.6 to 102.3% and reproducibility relative standard deviation for musk ambrette in 6 fragrance test samples ranged from 2.78 to 22.87%."
+    },
+    {
+        "pmid": 7813235,
+        "safty sideeffects": [
+            "erythroderma",
+            "photodermatitis"
+        ],
+        "purpose": "to report a case of erythroderma with underlying persistent light reaction due to musk ambrette",
+        "conclusion": "persistent light reaction should be included in the differential diagnosis of erythroderma."
+    },
+    {
+        "pmid": 8043387,
+        "purpose": "to analyze photopatch test reactions using a computerized substance specific reaction pattern analysis",
+        "conclusion": "musk ambrette was identified as a typical substance for delayed type reactions (category 4), which are well-known photoallergic reaction patterns."
+    },
+    {
+        "pmid": 1469140,
+        "purpose": "to describe the treatment of musk ketone-induced chronic actinic dermatitis with cyclosporine and puva.",
+        "conclusion": "the patient with chronic actinic dermatitis was successfully treated with a combination of cyclosporine and puva after initial unsuccessful treatment with puva therapy alone."
+    },
+    {
+        "pmid": 1296473,
+        "purpose": "to evaluate the effectiveness of corticopuvatherapy in treating severe chronic actinic dermatitis",
+        "conclusion": "corticopuvatherapy is a very efficient means of treating severe chronic actinic dermatitis."
+    },
+    {
+        "pmid": 1791247,
+        "safty sideeffects": [
+            "hyperpigmentation"
+        ],
+        "purpose": "to report a case of pigmented contact dermatitis from musk moskene in cheek rouges",
+        "conclusion": "a case of pigmented contact dermatitis from musk moskene in cheek rouges was reported, with hyperpigmentation diminishing after discontinuing use of the causative cheek rouge."
+    },
+    {
+        "pmid": 1879588,
+        "purpose": "to evaluate a 57-year-old man with persistent light reaction and contact allergies to musk ambrette and fragrance mix",
+        "conclusion": "a lowered minimal erythema dose to uv-b was observed, with normal reactions to long-wave uv-a and visible radiation. skin biopsy showed acute spongiotic dermatitis."
+    },
+    {
+        "pmid": 2379895,
+        "purpose": "to investigate the photoallergic potential of various compounds using a mouse ear-swelling model.",
+        "conclusion": "the mouse ear-swelling model is a potentially useful model for investigative and predictive photoallergy testing, with musk ambrette showing a significant photoallergic response."
+    },
+    {
+        "pmid": 2977817,
+        "purpose": "to present the collective results of photopatch testing on patients with suspected photodermatosis.",
+        "conclusion": "musk ambrette and para-aminobenzoic acid were identified as leading photosensitizers in patients with suspected photodermatosis."
+    },
+    {
+        "pmid": 2968373,
+        "purpose": "to analyze the results of photopatch testing performed at the mayo clinic from 1980 through 1985.",
+        "conclusion": "photopatch testing is an essential part of the evaluation of patients who are suspected of having photosensitive dermatitis."
+    },
+    {
+        "pmid": 3581820,
+        "purpose": "to describe a case of lichenoid photocontact dermatitis caused by musk ambrette.",
+        "conclusion": "a patient developed a pigmentary dermatitis of the face with histological features of a lichenoid reaction due to photocontact with musk ambrette."
+    },
+    {
+        "pmid": 3568644,
+        "purpose": "to report cases of airborne pigmented contact dermatitis due to musk ambrette in incense",
+        "conclusion": "a woman developed airborne pigmented contact dermatitis due to musk ambrette in incense, confirmed by patch testing."
+    },
+    {
+        "pmid": 3718861,
+        "safty sideeffects": [
+            "facial eczema",
+            "plaques of eczema",
+            "jawline dermatitis",
+            "acute contact dermatitis",
+            "chronic actinic dermatitis"
+        ],
+        "synergy negative": [
+            "cross reaction with moskene occurred"
+        ],
+        "purpose": "to study contact and photocontact allergy to musk ambrette in patients",
+        "conclusion": "scrupulous avoidance of musk ambrette has resulted in clinical resolution in most patients."
+    },
+    {
+        "pmid": 3709143,
+        "safty sideeffects": [
+            "photoallergy"
+        ],
+        "purpose": "to compare the potential of nitro musk substances to cause photoallergy, phototoxicity, and contact sensitivity.",
+        "conclusion": "musk ambrette caused a high incidence of photoallergy, while other nitro musks did not show potential to produce photoallergy. musk xylol and musk ketone were weak sensitizers, and musk ketone was weakly phototoxic."
+    },
+    {
+        "pmid": 4092452,
+        "safty sideeffects": [
+            "photosensitivity"
+        ],
+        "purpose": "to report a case of persistent photosensitivity with positive photopatch tests to musk ambrette and an after-shave lotion.",
+        "conclusion": "a patient with persistent photosensitivity showed positive photopatch tests to musk ambrette and an after-shave lotion, with extreme sensitivity to uv radiation, especially uvb."
+    },
+    {
+        "pmid": 4070029,
+        "purpose": "to investigate photocontact allergy to musk ambrette and contact allergy to its photoproducts",
+        "conclusion": "a strong photoallergy to musk ambrette and a plain contact allergy to its photoproducts were demonstrated."
+    },
+    {
+        "pmid": 6497410,
+        "purpose": "to study the clinical and photobiological features of persistent light reactors in patients with chronic photodermatitis.",
+        "conclusion": "persistent light reactivity associated with photoallergic contact dermatitis shows a spectrum of disease activity and photosensitivity."
+    },
+    {
+        "pmid": 6487544,
+        "safty sideeffects": [
+            "photosensitivity"
+        ],
+        "purpose": "to study the clinical and photobiological effects of musk ambrette on photosensitivity",
+        "conclusion": "musk ambrette caused contact photosensitivity in five patients, with one showing transient light reactivity and four showing persistent light reactivity. all patients reacted abnormally to uv-b and three to uv-a."
+    },
+    {
+        "pmid": 6401124,
+        "purpose": "to develop and validate a quantitative in vitro method for phototoxic evaluation of chemicals.",
+        "conclusion": "the in vitro assay can be used for screening raw materials to reduce animal usage while maintaining consumer protection, although it does not discriminate between phototoxins and photoallergens."
+    },
+    {
+        "pmid": 6531294,
+        "purpose": "to investigate the response of a patient with pd/ar syndrome to patch and photopatch testing with musk ambrette and congeners.",
+        "conclusion": "only the photopatch tests with musk ambrette and with the photodecomposed musk ambrette gave positive results, not supporting the hypothesis that photocontact allergy to musk ambrette is a contact allergy to a photodecomposition product."
+    },
+    {
+        "pmid": 6237881,
+        "safty sideeffects": [
+            "photosensitivity"
+        ],
+        "purpose": "to confirm photosensitivity to musk ambrette in men",
+        "conclusion": "photosensitivity to musk ambrette was confirmed in 15 men previously photopatch tested and in a further 4 men currently attending the clinic."
+    },
+    {
+        "pmid": 6713843,
+        "purpose": "to evaluate the allergenic potential of musk ambrette in patients with chronic actinic dermatitis through photopatch testing.",
+        "conclusion": "musk ambrette was identified as the only significant allergen in the standard photopatch test series for patients with chronic actinic dermatitis."
+    },
+    {
+        "pmid": 6839733,
+        "safty sideeffects": [
+            "photoallergic reaction"
+        ],
+        "purpose": "to evaluate the occurrence of photoallergic reactions to musk ambrette in standard photopatch testing",
+        "conclusion": "photoallergic reaction to musk ambrette is a rare event, with only a few relevant reactions missed by excluding it from standard phototesting."
+    },
+    {
+        "pmid": 7152903,
+        "safty sideeffects": [
+            "photoallergic contact dermatitis"
+        ],
+        "purpose": "to report photoallergic contact dermatitis to musk ambrette in two male patients",
+        "conclusion": "musk ambrette caused photoallergic contact dermatitis in two male patients, with reactions to uv-a light and after shave lotions containing musk ambrette."
+    },
+    {
+        "pmid": 7047832,
+        "purpose": "to report an improved experimental guinea pig model for inducing photoallergic contact dermatitis to musk ambrette",
+        "conclusion": "the study reports an improved experimental guinea pig model for inducing photoallergic contact dermatitis to musk ambrette, which does not require nuchal stripping with cellophane tape."
+    },
+    {
+        "pmid": 7259224,
+        "safty sideeffects": [
+            "photosensitivity"
+        ],
+        "purpose": "to report a case of persistent photosensitivity caused by musk ambrette.",
+        "conclusion": "a persistent light reactivity induced by musk ambrette has most likely developed in this patient."
+    },
+    {
+        "pmid": 7247426,
+        "purpose": "to report studies concerning a patient with contact photosensitivity to musk ambrette",
+        "conclusion": "the histopathologic findings in the phototest and photopatch test sites were those of an acute spongiotic dermatitis. no abnormal change was seen with ultraviolet a radiation exposure alone."
+    },
+    {
+        "pmid": 7430459,
+        "purpose": "to report cases of photoallergic contact dermatitis to musk ambrette and emphasize the potential for fragrances to cause contact photosensitivity.",
+        "conclusion": "two male patients with photoallergic contact dermatitis to musk ambrette were reported, with photopatch tests confirming the diagnosis. exposure to household or cosmetic products containing musk ambrette can be a source of contact photosensitivity."
+    }
+]
